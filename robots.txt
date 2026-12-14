@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clutchchampion.github.io/dark-souls-3-save-manager/sitemap.xml
